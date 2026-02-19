@@ -1,2 +1,3 @@
 # program-demo
-This is my first Repositary.
+This is my first git Repositary.
+author - pratiksha pundlik saptale.
